@@ -22,3 +22,6 @@ See attached PDF: CCAR-F-Sample-Questions Domain1.pdf
 Want full-length timed mock exams with detailed explanations for every answer? Access this course and practice
 
 https://www.udemy.com/course/claude-certified-architect-foundations-exam-practice-test
+
+## Best and highest rated Udemy Course for CCAR-F Practice test
+https://www.udemy.com/course/claude-certified-architect-foundations-exam-practice-test/?referralCode=23E00028B3FE845B9D31
